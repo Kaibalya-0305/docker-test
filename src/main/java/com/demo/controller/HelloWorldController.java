@@ -7,7 +7,9 @@ import org.springframework.web.bind.annotation.RestController;
 public class HelloWorldController {
 	@GetMapping("/message")
 	public String getMessage() {
-		return "hello-kaibalya";
+		return "Its Docker File";
 	}
+	
+	
 
 }
